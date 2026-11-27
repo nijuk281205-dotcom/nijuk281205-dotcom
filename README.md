@@ -1,7 +1,8 @@
 <p align="center">
-  <img src="./assets/github-banner.png"
+  <img src="./assets/github%20banner.png"
        width="100%"
        alt="Nijaguna Developer Banner">
+</p>
 </p>
 <h1 align="center">Hey there! 👋 I'm Nijaguna</h1>
 
