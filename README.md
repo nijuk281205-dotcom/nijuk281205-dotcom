@@ -1,4 +1,4 @@
-<h1 align="center">Hey there! 👋 I'm Nijauna</h1>
+<h1 align="center">Hey there! 👋 I'm Nijaguna</h1>
 
 <h3 align="center">💻 Computer Science Engineering Student | Aspiring Software Engineer | AI/ML Enthusiast</h3>
 
